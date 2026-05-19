@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Chewy&family=Coiny&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Serif+JP:wght@200..900&family=Oleo+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Satisfy&family=Sniglet&family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&display=swap');
+body {
+  background-image: url("image/cute-ramen-kiri.png"), url("image/cute-ramen-kanan.png");
+  background-position: left top, right top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+    width: 990px;
+    background-image: url("image/main-4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    font-size: 30px;
+    color: skyblue;
+    padding: 20px 0;
+    text-shadow: 
+     4px  0px 3px #2d7fdc,
+    -4px  0px 3px #2d7fdc,
+     0px  4px 3px #2d7fdc,
+     0px -4px 3px #2d7fdc,
+
+     4px 4px  3px #2d7fdc,
+    -4px -4px 3px #2d7fdc,
+     4px -4px 3px #2d7fdc,
+    -4px  4px 3px #2d7fdc;
+}
+
+.header h1 {
+    margin-top: 0;
+    margin-bottom: 40px;
+    margin-left: 25px;
+    padding: auto;
+    font-family: "Akt", sans-serif;
+}
+
+.wrapper {
+    width: 990px;
+    margin: auto;
+    min-height: 100vh;
+    position: relative;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+     background: linear-gradient(
+        to bottom,
+        #91cbff,
+        #b6dcff,
+        #8abfff,
+        #77b1ff
+    );
+}
+
+.main-visual img {
+    width: 990px;
+    padding: 0;
+}
+
+.side-top {
+    width: 990px;
+    height: 28px;
+
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+.side-right {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 28px;
+    height: 89%;
+
+    object-fit: cover;
+}
+
+.side-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 28px;
+    height: 89%;
+    object-fit: cover;
+}
+
+.top-ramen {
+    position: relative;
+    height: 200px;
+    width: 800px;
+    margin: auto;
+    top: -40px;
+}
+
+.top-ramen img {
+    position: absolute;
+    width: 250px;
+    animation: goyang 2s ease-in-out infinite;
+    transform-origin: center;
+}
+
+.top-ramen img:nth-child(1) {
+    left: 90px;
+    top: 15px;
+    z-index: 1;
+}
+
+.top-ramen img:nth-child(2) {
+    left: 275px;
+    top: 45px;
+    z-index: 3;
+}
+
+
+.top-ramen img:nth-child(3) {
+    left: 460px;
+    top: 15px;
+    z-index: 2;
+}
+
+@keyframes goyang {
+    0% {
+        transform: rotate(-5deg);
+    }
+
+    50% {
+        transform: rotate(5deg);
+    }
+
+    100% {
+        transform: rotate(-5deg);
+    }
+}
+
+.spesial-menu {
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    text-shadow: 
+     4px  0px 3px #2d7fdc,
+    -4px  0px 3px #2d7fdc,
+     0px  4px 3px #2d7fdc,
+     0px -4px 3px #2d7fdc,
+
+     4px 4px 3px #2d7fdc,
+    -4px -4px 3px #2d7fdc,
+     4px -4px 3px #2d7fdc,
+    -4px  4px 3px #2d7fdc;
+
+    margin: 40px 0 30px;
+    
+}
+
+.button-menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 0 50px;
+}
+
+.button-menu a {
+    display: flex;
+    width: 350px;
+    height: 65px;
+    font-size: 25px;
+    color: #539bde;
+    font-weight: bold;
+
+    background-image: url("image/tombol-kupon.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    align-items: center;  
+    justify-content: center;   
+    position: relative;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    margin: auto;
+}
+
+.button-menu img {
+    position: relative;
+    width: 30px;
+    height: 30px;
+}
+
+.button-one img {
+    left: 50px;
+}
+
+.button-two img{
+    left: 65px;
+}
+
+.button-three img{
+    left: 5px;
+}
+
+.button-menu a:hover {
+   color: skyblue;  
+   transform: scale(1.05);
+   transition: 0.2s; 
+}
+
+
+.ramen-section {
+    position: relative;
+    width: 900px;
+    margin: auto;
+   
+    display: flex;
+    align-items: center;
+   
+    gap: 30px;
+    margin: 80px 40px;
+    color: #4779be;
+}
+
+.ramen-section img {
+    position: absolute;
+    z-index: 2;
+}
+
+.satu {
+    left: 20px;
+    top: 75px;
+    width: 265px;
+    height: 228px;
+}
+
+.dua {
+    right: -5px;
+    top: 90px;
+    width: 280px;
+    height: 230px;
+}
+
+.tiga {
+    left: 25px;
+    top: 85px;
+    width: 275px;
+    height: 240px;
+}
+
+
+.ramen-text {
+    width: 670px;
+    margin: auto;
+}
+
+.ramen-text h2 {
+    font-size: 50px;
+    margin-bottom: 0;
+    margin-left: 170px;
+    margin-top: -30px;
+    font-weight: bold;
+    color: #539bde;
+    text-shadow: 
+     1px  0px 1px black,
+    -1px  0px 1px black,
+     0px  1px 1px black,
+     0px -1px 1px black,
+
+     1px  1px 1px black,
+    -1px -1px 1px black,
+     1px -1px 1px black,
+    -1px  1px 1px black;
+}
+
+.ramen-text h3 {
+    color: #4779be;
+    margin-bottom: 10px;
+    margin-left: 180px;
+    font-weight: bold;
+    font-size: 21px;
+}
+
+#hirugao h2 {
+    margin-right: 0;
+    margin-left: 300px;
+}
+
+#hirugao h3 {
+    margin-right: 0;
+    margin-left: 40px;
+}
+
+
+.deskripsi {
+    width: 620px;
+    height: 140px;
+    padding: 30px 20px;
+    margin-left: -25px;
+
+    background-image: url("image/box-text.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#tamago .deskripsi {
+    padding-left: 120px;
+}
+
+#hirugao .deskripsi {
+    padding-right: 120px;
+}
+
+#soranoiro .deskripsi {
+    padding-left: 120px;
+}
+
+#tamago .deskripsi p {
+    color: #4779be;
+    font-size: 15px;
+    margin-left: 75px;
+    margin-right: 50px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+#hirugao .deskripsi p {
+    color: #4779be;
+    font-size: 16px;
+    margin-left: 40px;
+    margin-right: 115px;
+    font-weight: bold;
+}
+
+#soranoiro .deskripsi p {
+    color: #4779be;
+    font-size: 15px;
+    margin-left: 90px;
+    margin-right: 50px;
+    font-weight: bold;
+    margin-top: 0;
+    
+}
+
+.kupon {
+    text-align: center;
+    margin-top: 60px;
+    margin: auto;
+    font-size: 45px;
+    margin-bottom: 35px;
+    font-family: "Akt", sans-serif;
+    
+}
+
+.kupon a {
+    display: flex;
+    width: 600px;
+    height: 120px;
+
+    background-image: url("image/tombol-kupon.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    align-items: center;  
+    justify-content: center;
+    gap: 20px;            
+    text-decoration: none;
+    color: #539bde;
+    text-shadow: 
+    2px  0px 2px #0a63be,
+    -2px  0px 2px #0a63be,
+     0px  2px 2px #0a63be,
+     0px -2px 2px #0a63be,
+
+     2px  2px 2px #0a63be,
+    -2px -2px 2px #0a63be,
+     2px -2px 2px #0a63be,
+    -2px  2px 2px #0a63be;
+    
+    font-size: 50px;
+    font-weight: bold;
+
+    text-align: center;
+    line-height: 120px;
+
+    margin: auto;
+}
+
+
+.kupon img {
+    width: 60px;
+    height: 60px;
+}
+
+.kupon a:hover {
+   color: skyblue;  
+   transform: scale(1.05);
+   transition: 0.2s; 
+}
+
+
+.akses {
+    background-image: url("image/background-bawah.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    padding: 20px 10px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.akses h2 {
+    font-size: 43px;
+    color: #ffffff;
+    margin-bottom: 25px;
+    margin-left: 35px;
+}
+
+.akses p {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 25px;
+    margin-left: 35px;
+    font-weight: bold;
+    line-height: 1.0;
+}
